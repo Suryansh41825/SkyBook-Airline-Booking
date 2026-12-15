@@ -1,0 +1,16 @@
+{
+  "name": "skybook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SkyBook — full-stack airline booking platform (React + Vite + Tailwind / Express + MongoDB)",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "seed": "npm run seed --prefix backend",
+    "dev": "concurrently -n api,web -c blue,cyan \"npm:start --prefix backend\" \"npm:dev --prefix frontend\"",
+    "build": "npm run build --prefix frontend",
+    "start": "npm start --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
