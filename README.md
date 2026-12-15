@@ -1,4 +1,9 @@
 # SkyBook ✈️ — Full-Stack Airline Booking Platform
+## 🚀 Live Demo
+
+🌐 **Live Website:** https://skybook-airline-booking-frontend.vercel.app/
+
+⚙️ **Backend API:** https://skybook-airline-booking.onrender.com/api/health
 
 A complete, production-style airline reservation platform built with **React + Vite + Tailwind CSS** on the front end and **Node.js + Express + MongoDB (Mongoose)** on the back end. Users search realistic flights, pick seats, pay through a clearly-labelled demo (or real Razorpay) checkout, download a PDF e-ticket and manage their bookings — while admins manage flights, bookings and users from a role-protected dashboard.
 
